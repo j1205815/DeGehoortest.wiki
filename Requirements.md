@@ -20,5 +20,11 @@ Waarom? Om de tijd van werknemers te besparen en geld te besparen.
 3. Het systeem moet foutbestendig zijn.
 Waarom? Een systeem dat constant crash'd of moeilijk te gebruiken is zal mensen afkeren.
 
+Het systeem moet de resultaten weergeven.
+Zodat de gebruiker weet of hun een medewerker moeten inschakelen voor een gehoortest.
+
+Een e-mail invullen? 
+Direct een gehoortest plannen?
+Agende moet dan beschikbaar zijn.
 
 De bedoeling van deze software is om bestaande of nieuwe klanten te up-sellen of cross-sellen middels nieuwschierigheid
