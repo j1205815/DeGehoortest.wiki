@@ -1,5 +1,11 @@
 Initiele requirements
 
+<j1205815/DeGehoortest/#1>
+
+<j1205815/DeGehoortest/issues/1>
+
+issues/#1
+
 De opdrachtgever wil <iets verbeteren>
 De klant wil <Iets extras kunnen>
 
@@ -7,6 +13,7 @@ https://github.com/j1205815/DeGehoortest/issues/1#issuecomment-2367226375_
 Business requirements
 1
 Het bedrijf wil een evaluatieve interactieve gehoortest hebben die automatisch/zelfstandig uitgevoerd kan worden door individuelen op locatie van bedrijf zonder overzicht van personeel. 
+
 https://github.com/users/j1205815/projects/3/views/3?pane=issue&itemId=80670095
 [Businessrequirement 1](https://github.com/j1205815/DeGehoortest/issues/1#issue-2541518224)
 https://github.com/j1205815/DeGehoortest/issues/1#issue-2541518224
